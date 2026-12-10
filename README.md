@@ -1,10 +1,10 @@
 # Paperwerk: Case Study
 
-**Rechnungs- und Dokumenten-Workspace für Freelancer.** Angebote, Rechnungen, Verträge und NDAs direkt im Browser erstellen, mit KI-Unterstützung, als PDF und als ZUGFeRD-E-Rechnung.
+**Rechnungen, die stimmen und nach dir aussehen.** Paperwerk schreibt Angebote und Rechnungen für Selbstständige in Deutschland, prüft die Pflichtangaben nach § 14 UStG und legt die E-Rechnung (ZUGFeRD) gleich mit ins PDF.
 
-**Live:** [paperwerk.online](https://paperwerk.online)
+**Live:** [paperwerk.online](https://paperwerk.online) · kostenlos testen, ohne Kreditkarte
 
-![Paperwerk](docs/screenshot.jpg)
+![Paperwerk Startseite](docs/screenshot.jpg)
 
 ---
 
@@ -12,18 +12,29 @@ Dieses Repo ist eine **Case Study ohne Quellcode**: Paperwerk ist ein laufendes 
 
 ## Aufgabe
 
-Freelancer verlieren Zeit mit Vorlagen und Formalien. Paperwerk soll Dokumente in Sekunden erzeugen, professionell aussehen und die E-Rechnungspflicht abdecken.
+Freelancer verlieren Zeit mit Vorlagen und Formalien, und die E-Rechnungspflicht macht es nicht leichter. Paperwerk soll Rechnungen in Minuten erzeugen, professionell aussehen und formal stimmen. Der Editor soll dabei so wenig im Weg stehen wie möglich.
 
 ## Was die App kann
 
-- **Dokumente:** Angebote, Rechnungen, Verträge und NDAs mit eigenen Vorlagen, Schriften und Markenfarben
-- **E-Rechnung:** ZUGFeRD-XML für die E-Rechnungspflicht
-- **PDF-Erzeugung:** mehrseitige Layouts mit eigener Seitenumbruch-Logik, mit Tests abgesichert
-- **KI-Assistenz:** Texte verbessern, Angebotstexte und Verträge generieren, Rechnungspositionen aus Dokumenten auslesen, Dokumente vor dem Versand prüfen
-- **Versand und Tracking:** Rechnungen per E-Mail, Online-Ansicht per Link, Status "gesehen"
-- **Kunden und Auswertung:** Kundenverwaltung, Umsatz-Analytics, DATEV-Export für den Steuerberater
-- **Abos:** Stripe Checkout und Kundenportal
-- **Mehrsprachig:** Deutsch, Englisch, Französisch, Spanisch
+- **Ein Formular, ein Blatt, keine Reiter:** Links stehen die Abschnitte in der Reihenfolge des Blatts, rechts liegt das Blatt. Was links steht, steht rechts auf dem Dokument.
+- **Rechnungs-Check nach § 14 UStG:** Die App prüft laufend die Pflichtangaben, zeigt, was fehlt, und springt per Klick ins Feld. Solange etwas fehlt, lässt sich die Rechnung nicht fertigstellen.
+- **E-Rechnung:** Die Rechnungsdaten stecken als ZUGFeRD-XML im PDF, eine Datei für Mensch und Software.
+- **Abschlag und Schlussrechnung:** Zahlungsplan im Angebot, jeder Abschlag als eigene Rechnung mit eigener Nummer, die Schlussrechnung zieht ab, was schon berechnet ist.
+- **Angebot wird Rechnung:** Ein Klick übernimmt Kunde, Positionen und Layout.
+- **Eigenes Design:** Vier Vorlagen (Klassisch, Modern, Studio, Raster) mit Logo, Hausfarbe und Schrift. Im Raster liegen zwölf Spalten, in denen sich die Bausteine frei anordnen lassen.
+- **Steuerfälle:** Kleinunternehmer nach § 19 UStG, dazu 7 %, Reverse Charge und Ausfuhr.
+- **Kunden und Projekte:** Pro Kunde eine Akte mit Adresse, Zahlungsziel, Projekten und allen Dokumenten.
+- **DATEV-Export:** Rechnungen als CSV im Buchungsstapel-Format für die Steuerberatung.
+- **KI-Hilfe:** Positionen vorschlagen und Texte glätten, wenn man das will.
+- **Verträge:** Lizenzvertrag und NDA im selben Layout wie die Rechnungen.
+
+![Editor mit Formular und Blatt](docs/editor.jpg)
+
+![Vorlagen und Raster](docs/vorlagen.jpg)
+
+## Gestaltung
+
+Die Oberfläche ist hell, ruhig und typografisch geführt, das Blatt steht im Mittelpunkt. Beispieldaten auf der Seite sind erfunden.
 
 ## Tech-Stack
 
